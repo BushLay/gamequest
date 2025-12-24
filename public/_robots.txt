@@ -1,0 +1,12 @@
+# GameQuest Robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://gamequest.com/sitemap.xml
+
+# Disallow admin paths (if any)
+Disallow: /admin/
+Disallow: /_nuxt/
+Disallow: /api/
